@@ -5,7 +5,7 @@ O cliente apresentou um problema relacionado ao crescimento do lixo têxtil e pe
 
 Nosso trabalho foi analisar a necessidade, planejar a solução e desenvolver um protótipo funcional que atendesse todas as expectativas do cliente.
 
-🎯 Sobre o Desafio
+## 🎯 Sobre o Desafio
 
 O pedido do cliente era criar um produto, serviço ou aplicativo capaz de transformar o destino de roupas usadas, evitando que acabem no lixo e dando a elas uma nova utilidade.
 
@@ -21,7 +21,7 @@ Criar algo replicável por pessoas e empresas.
 
 Desenvolver um plano de divulgação da solução.
 
-🚫 Restrições do Cliente
+## 🚫 Restrições do Cliente
 
 A solução não pode envolver:
 
@@ -31,7 +31,7 @@ Estruturas industriais complexas;
 
 Produtos frágeis ou que reforcem o consumo rápido.
 
-✨ Nota sobre possíveis expansões futuras
+## ✨ Nota sobre possíveis expansões futuras
 
 Embora o foco inicial seja a venda de roupas usadas, o sistema poderá futuramente incluir uma aba de doação — mas essa funcionalidade não faz parte do escopo atual, sendo apenas uma expansão possível.
 
