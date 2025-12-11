@@ -1,6 +1,6 @@
 ## 🖥️ Frontend
 
-* React 19 – Biblioteca principal usada na construção da interface.
+* React 19.x – Biblioteca principal usada na construção da interface.
 
 * React DOM – Renderização da aplicação no navegador.
 
