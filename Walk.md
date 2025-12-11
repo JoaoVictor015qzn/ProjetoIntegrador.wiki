@@ -1,4 +1,8 @@
-# **:rocket: Visão Geral do Projeto**
+# :dizzy: Walk – Brechó Digital Sustentável
+
+Uma plataforma que prolonga o ciclo de vida das roupas usadas, conectando pessoas que desejam vender peças em bom estado a consumidores que buscam alternativas mais econômicas e sustentáveis.
+
+## # **:rocket: Visão Geral do Projeto**
 
 Este projeto foi desenvolvido a partir de uma demanda real publicada na plataforma de desafios SENAI, disponível neste link interno: Demanda 11604 – Reciclagem Criativa na Moda.
 O cliente apresentou um problema relacionado ao crescimento do lixo têxtil e pediu o desenvolvimento de uma solução sustentável e aplicável na prática.
