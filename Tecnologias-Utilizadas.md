@@ -33,17 +33,17 @@
 
 ### **🔧 Backend**
 
-.NET (C#) – Utilizado no desenvolvimento da API responsável pela comunicação entre frontend e banco de dados.
+* .NET (C#) – Utilizado no desenvolvimento da API responsável pela comunicação entre frontend e banco de dados.
 
-Python – Usado em partes específicas da aplicação, como integrações automáticas e scripts.
+* Python – Usado em partes específicas da aplicação, como integrações automáticas e scripts.
 
-OpenAI API (ChatGPT) – Integrada ao backend para recursos de inteligência artificial.
+* OpenAI API (ChatGPT) – Integrada ao backend para recursos de inteligência artificial.
 
 ### **🗄️ Banco de Dados**
 
-PostgreSQL – Banco de dados relacional principal utilizado pela aplicação.
+* PostgreSQL – Banco de dados relacional principal utilizado pela aplicação.
 
-SQL – Linguagem utilizada para manipulação e consulta dos dados no banco PostgreSQL.
+* SQL – Linguagem utilizada para manipulação e consulta dos dados no banco PostgreSQL.
 
 ### **🐳 Infraestrutura / DevOps**
 
