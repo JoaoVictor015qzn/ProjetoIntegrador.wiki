@@ -1,4 +1,4 @@
-:rocket: Visão Geral do Projeto
+# **:rocket: Visão Geral do Projeto**
 
 Este projeto foi desenvolvido a partir de uma demanda real publicada na plataforma de desafios SENAI, disponível neste link interno: Demanda 11604 – Reciclagem Criativa na Moda.
 O cliente apresentou um problema relacionado ao crescimento do lixo têxtil e pediu o desenvolvimento de uma solução sustentável e aplicável na prática.
@@ -20,3 +20,18 @@ Mostrar como a ideia pode gerar renda.
 Criar algo replicável por pessoas e empresas.
 
 Desenvolver um plano de divulgação da solução.
+
+🚫 Restrições do Cliente
+
+A solução não pode envolver:
+
+Grande consumo de água ou produtos poluentes;
+
+Estruturas industriais complexas;
+
+Produtos frágeis ou que reforcem o consumo rápido.
+
+✨ Nota sobre possíveis expansões futuras
+
+Embora o foco inicial seja a venda de roupas usadas, o sistema poderá futuramente incluir uma aba de doação — mas essa funcionalidade não faz parte do escopo atual, sendo apenas uma expansão possível.
+
