@@ -28,3 +28,23 @@
 ### 📦 **Tipos & Ambiente**
 
 * @types/react, @types/node, @types/react-dom – Tipagem completa para ambiente React/Node.
+
+# **🐳 Backend e Banco de Dados**
+
+### **🔧 Backend**
+
+.NET (C#) – Utilizado no desenvolvimento da API responsável pela comunicação entre frontend e banco de dados.
+
+Python – Usado em partes específicas da aplicação, como integrações automáticas e scripts.
+
+OpenAI API (ChatGPT) – Integrada ao backend para recursos de inteligência artificial.
+
+### **🗄️ Banco de Dados**
+
+PostgreSQL – Banco de dados relacional principal utilizado pela aplicação.
+
+SQL – Linguagem utilizada para manipulação e consulta dos dados no banco PostgreSQL.
+
+### **🐳 Infraestrutura / DevOps**
+
+* Docker – Usado para contêinerizar o backend e o banco de dados, facilitando deploy, escalabilidade e reprodução do ambiente.
