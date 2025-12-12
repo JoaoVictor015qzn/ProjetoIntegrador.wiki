@@ -9,7 +9,7 @@ Esta página explica como qualquer membro da equipe pode contribuir para o proje
 * Uma branch própria para trabalhar
 * Ambiente de desenvolvimento configurado (React, Node, etc. conforme o projeto)
 
-## 🚀 Como Clonar o Repositório
+## 🚀 Como Clonar o Repositório e rodar
 
 Abra o terminal e execute:
 
