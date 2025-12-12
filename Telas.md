@@ -65,7 +65,6 @@
 * Calçados
 
 **Categorias em destaque**
-
 **Cards clicáveis organizados em grid, representando as principais seções da loja:**
 
 * Feminino
@@ -96,3 +95,55 @@ Cada card redireciona diretamente para a categoria correspondente.
 Localizado no canto inferior direito.
 Ao clicar, abre o atendimento automatizado.
 
+<img width="1305" height="609" alt="image" src="https://github.com/user-attachments/assets/d7a589b7-704e-46da-87c9-f0ee034ae945" />
+
+# Tela de Configurações - A Tela de Configurações permite que o usuário visualize e atualize suas informações pessoais dentro da plataforma. Ela centraliza dados como nome, contato, CPF, imagem de perfil e preferências básicas, garantindo que o usuário possa manter seu cadastro sempre atualizado. Também oferece acesso rápido a seções como cartões, endereços, compras e ferramentas da loja.
+
+📌 Elementos da Tela
+
+**Menu lateral de navegação**
+**Localizado à esquerda, oferece acesso direto às principais seções da conta:**
+
+* Minha conta
+* * Perfil
+* * Meus cartões
+* * Endereços
+* Minhas compras
+* * Entregas
+* * Meu carrinho
+* * Favoritos
+* Minha loja (para usuários vendedores)
+Esse menu permanece fixo para facilitar a navegação entre telas relacionadas ao usuário.
+
+**Formulário de dados pessoais**
+**Posicionado no centro da tela, inclui os seguintes campos editáveis:**
+
+* Nome de Usuário
+* Nome
+* Sobrenome
+* E-mail
+* Número de Telefone
+* Sexo: Feminino, Masculino ou Outros
+* CPF
+* Todos os campos podem ser atualizados conforme a necessidade do usuário.
+
+**Área de imagem de perfil**
+**Localizada à direita, permite:**
+
+* Visualizar a foto atual (ou avatar padrão)
+* Selecionar uma nova imagem utilizando o botão “Selecionar imagem”
+* A foto é enviada e salva para reaparecer corretamente nas próximas edições.
+
+**Botão de salvar alterações**
+**Um botão principal que confirma e atualiza todas as informações inseridas no formulário:**
+
+* Salvar alterações
+* Após o clique, os dados são validados e salvos.
+
+**Botão de exclusão de conta**
+**Na parte inferior, há um botão destacado em vermelho:**
+
+* Excluir Minha Conta
+* Destinado à remoção permanente da conta, com etapas de confirmação para evitar exclusões acidentais.
+
+<img width="1303" height="609" alt="image" src="https://github.com/user-attachments/assets/3c3bf099-fc53-4c98-9c97-ef40f01f03de" />
