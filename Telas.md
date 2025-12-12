@@ -156,6 +156,8 @@ Etapa final do processo de compra, onde o usuário escolhe a forma de pagamento.
 * Destaque visual para o método selecionado
 * Botão Finalizar Pedido, que conclui a compra
 
+<img width="1319" height="610" alt="image" src="https://github.com/user-attachments/assets/759ddc10-4353-4976-bc65-4a46130491cf" />
+
 # Tela de Configurações - A Tela de Configurações permite que o usuário visualize e atualize suas informações pessoais dentro da plataforma. Ela centraliza dados como nome, contato, CPF, imagem de perfil e preferências básicas, garantindo que o usuário possa manter seu cadastro sempre atualizado. Também oferece acesso rápido a seções como cartões, endereços, compras e ferramentas da loja.
 
 ### 📌 Elementos da Tela
