@@ -99,7 +99,7 @@ Ao clicar, abre o atendimento automatizado.
 
 # Tela de Configurações - A Tela de Configurações permite que o usuário visualize e atualize suas informações pessoais dentro da plataforma. Ela centraliza dados como nome, contato, CPF, imagem de perfil e preferências básicas, garantindo que o usuário possa manter seu cadastro sempre atualizado. Também oferece acesso rápido a seções como cartões, endereços, compras e ferramentas da loja.
 
-📌 Elementos da Tela
+### 📌 Elementos da Tela
 
 **Menu lateral de navegação**
 **Localizado à esquerda, oferece acesso direto às principais seções da conta:**
@@ -108,10 +108,12 @@ Ao clicar, abre o atendimento automatizado.
 * * Perfil
 * * Meus cartões
 * * Endereços
+
 * Minhas compras
 * * Entregas
 * * Meu carrinho
 * * Favoritos
+
 * Minha loja (para usuários vendedores)
 Esse menu permanece fixo para facilitar a navegação entre telas relacionadas ao usuário.
 
@@ -147,3 +149,79 @@ Esse menu permanece fixo para facilitar a navegação entre telas relacionadas a
 * Destinado à remoção permanente da conta, com etapas de confirmação para evitar exclusões acidentais.
 
 <img width="1303" height="609" alt="image" src="https://github.com/user-attachments/assets/3c3bf099-fc53-4c98-9c97-ef40f01f03de" />
+
+# Tela de cartão - A tela Meus Cartões permite que o usuário gerencie as formas de pagamento cadastradas na plataforma.
+
+### 📌 Elementos da Tela
+
+**Lista de cartões cadastrados**
+**Exibe os cartões já salvos pelo usuário, geralmente mostrando:**
+
+* Últimos quatro dígitos
+* Nome do titular
+* Data de validade
+
+**Cada cartão pode apresentar ícones/buttons como:**
+
+* Excluir
+
+**Botão “Adicionar novo cartão”**
+**Localizado acima, permite cadastrar um novo cartão de crédito/débito.**
+**Ao clicar, o usuário é levado para um formulário contendo:**
+
+* Número do cartão
+* Nome do titular
+* Validade
+* CVV
+* Opção “Salvar"
+
+**Segurança**
+
+Dados sensíveis como número completo e CVV não ficam visíveis após o cadastro.
+A exibição é limitada a informações não sensíveis para proteger o usuário.
+
+<img width="1303" height="612" alt="image" src="https://github.com/user-attachments/assets/2b7049fb-e01d-43a8-8570-d112302ae5b3" />
+
+# Tela de Endereço - A tela Endereços permite que o usuário cadastre, visualize e gerencie todos os endereços utilizados para entrega de produtos na plataforma Walk. É uma seção essencial para o processo de compra, garantindo rapidez e precisão na escolha do local de entrega.
+
+### 📌 Elementos da Tela
+
+**Lista de endereços cadastrados**
+**Exibe todos os endereços já registrados, mostrando informações como:**
+
+* Nome do endereço (ex.: “Casa”, “Trabalho”)
+* Número de telefone
+* Número
+* Bairro
+* Cidade e Estado
+* CEP
+* Complemento
+
+**Cada endereço pode conter botões como:**
+
+* Editar endereço
+* Excluir endereço
+* Definir como principal
+
+**Botão “Adicionar novo endereço”**
+**Permite incluir um novo local de entrega.**
+**Ao clicar, o usuário visualiza um formulário com campos como:**
+
+* Nome do endereço
+* CEP
+* Rua / Avenida
+* Número de telefone
+* Número
+* Complemento (opcional)
+* Bairro
+* Cidade, Estado
+
+**Formulário de edição**
+**Quando um endereço existente é selecionado para edição, os campos vêm preenchidos, permitindo ajustes rápidos.**
+**Também há as ações:**
+
+* Salvar alterações
+* Cancelar
+
+<img width="1304" height="615" alt="image" src="https://github.com/user-attachments/assets/23ae74dd-fd45-4a16-a169-efff276005ac" />
+
