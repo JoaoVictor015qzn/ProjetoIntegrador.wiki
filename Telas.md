@@ -97,6 +97,65 @@ Ao clicar, abre o atendimento automatizado.
 
 <img width="1302" height="607" alt="image" src="https://github.com/user-attachments/assets/d2cb2526-88a3-4bfa-94dd-c04f7552961f" />
 
+# Tela de Compra - A tela de Compra é responsável por conduzir o usuário pelas etapas finais do pedido, garantindo clareza nas informações do carrinho, entrega e pagamento antes da confirmação.
+
+### 📌 Elementos da Tela
+
+**Etapa 1 – Carrinho**
+
+Nesta etapa, o usuário visualiza os produtos adicionados ao carrinho.
+**Lista de itens com:**
+
+* Imagem do produto
+* Nome
+* Tamanho e cor
+* Quantidade (com botões de aumentar e diminuir)
+* Preço individual
+* Opção de remover item do carrinho
+
+**Resumo da compra, contendo:**
+
+* Subtotal
+* Desconto aplicado (ex.: PIX 5%)
+* Valor total
+* Campo para adicionar cupom de desconto
+* Botão Continuar para avançar no fluxo
+
+**Etapa 2 – Entrega**
+
+Nesta etapa, o usuário informa ou confirma o endereço de entrega.
+**Campos disponíveis:**
+
+* Nome do destinatário
+* CEP
+* Rua
+* Número
+* Bairro
+* Cidade
+* Estado
+
+**Resumo lateral:**
+
+* Subtotal
+* Desconto aplicado
+* Total
+* Aviso de que o valor pode variar conforme o frete
+
+**Etapa 3 – Pagamento**
+
+Etapa final do processo de compra, onde o usuário escolhe a forma de pagamento.
+**Formas disponíveis:**
+
+* Cartão de crédito
+* Boleto bancário
+* Pix (com desconto de 5%)
+
+**Funcionalidades:**
+
+* Exibição do valor total da compra
+* Destaque visual para o método selecionado
+* Botão Finalizar Pedido, que conclui a compra
+
 # Tela de Configurações - A Tela de Configurações permite que o usuário visualize e atualize suas informações pessoais dentro da plataforma. Ela centraliza dados como nome, contato, CPF, imagem de perfil e preferências básicas, garantindo que o usuário possa manter seu cadastro sempre atualizado. Também oferece acesso rápido a seções como cartões, endereços, compras e ferramentas da loja.
 
 ### 📌 Elementos da Tela
