@@ -315,7 +315,7 @@ O vendedor escolhe como o produto será enviado (ex.: Correios, entrega própria
 
 **Ação principal**
 
-* Botão "Anunciar"
+**Botão "Anunciar"**
 Após preencher todos os dados obrigatórios, o vendedor pode confirmar a publicação do item. O sistema valida todas as informações antes de concluir o envio.
 
 <img width="1300" height="604" alt="image" src="https://github.com/user-attachments/assets/dca848b4-487f-4e6c-b2d5-caaee86a4b9c" />
