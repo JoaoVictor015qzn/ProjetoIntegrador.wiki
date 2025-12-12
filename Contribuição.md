@@ -1,6 +1,6 @@
 Esta página explica como qualquer membro da equipe pode contribuir para o projeto, garantindo organização, consistência e colaboração eficiente.
 
-#🔧 Pré-requisitos
+# 🔧 Pré-requisitos
 
 **Antes de contribuir, certifique-se de ter:**
 
