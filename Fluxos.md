@@ -1,7 +1,7 @@
 ### Esta página mostra, de forma organizada, os principais caminhos que o usuário segue dentro do sistema desde o login até as ações mais importantes como comprar, anunciar e gerenciar o perfil.
 
-## **Fluxo de Acesso (Login / Cadastro)**
-## **Passo a passo**
+## ** :white_check_mark: Fluxo de Acesso (Login / Cadastro)**
+**Passo a passo**
 
 **Usuário abre o sistema e vê a Tela de Login.**
 **Ele pode:**
@@ -22,3 +22,19 @@
 
 **:heavy_check_mark: Se faz login com sucesso:**
 * É direcionado para a Tela Home.
+
+## ** :dizzy: Fluxo para Navegar na Home**
+**Passo a passo**
+
+**Na Home, o usuário pode acessar:**
+
+* Categorias (Promoções, Feminino, Masculino, Acessórios, Calçados etc.)
+* Barra de Pesquisa
+* Chatbot
+* Carrinho
+* Favoritos
+* Configurações
+
+Ao clicar em qualquer categoria ou produto:
+
+* Abre a tela do produto com detalhes.
