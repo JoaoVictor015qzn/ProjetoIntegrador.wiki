@@ -95,7 +95,7 @@ Cada card redireciona diretamente para a categoria correspondente.
 Localizado no canto inferior direito.
 Ao clicar, abre o atendimento automatizado.
 
-<img width="1305" height="609" alt="image" src="https://github.com/user-attachments/assets/d7a589b7-704e-46da-87c9-f0ee034ae945" />
+<img width="1302" height="607" alt="image" src="https://github.com/user-attachments/assets/d2cb2526-88a3-4bfa-94dd-c04f7552961f" />
 
 # Tela de Configurações - A Tela de Configurações permite que o usuário visualize e atualize suas informações pessoais dentro da plataforma. Ela centraliza dados como nome, contato, CPF, imagem de perfil e preferências básicas, garantindo que o usuário possa manter seu cadastro sempre atualizado. Também oferece acesso rápido a seções como cartões, endereços, compras e ferramentas da loja.
 
@@ -270,7 +270,7 @@ A parte superior exibe o banner da loja e a foto de perfil, ambos editáveis. Lo
 
 **Ao final da página, caso não haja produtos anunciados, a loja apresenta uma área destacada com o botão “Anunciar”, incentivando o vendedor a cadastrar novos itens em sua vitrine.**
 
-<img width="1258" height="605" alt="image" src="https://github.com/user-attachments/assets/ca9c392b-12ae-40f0-b2d8-eb5e5585c063" />
+<img width="1290" height="605" alt="image" src="https://github.com/user-attachments/assets/9948a042-5ea3-4c2f-9bd5-92b4a5052030" />
 
 # Tela de Anunciar - A tela Anunciar Produto permite que o vendedor cadastre um novo item na loja de forma organizada e intuitiva. Nessa interface, o usuário pode enviar até várias imagens do produto, visualizar a prévia e removê-las antes de publicar.
 
@@ -319,3 +319,4 @@ O vendedor escolhe como o produto será enviado (ex.: Correios, entrega própria
 Após preencher todos os dados obrigatórios, o vendedor pode confirmar a publicação do item. O sistema valida todas as informações antes de concluir o envio.
 
 <img width="1300" height="604" alt="image" src="https://github.com/user-attachments/assets/dca848b4-487f-4e6c-b2d5-caaee86a4b9c" />
+<img width="1298" height="603" alt="image" src="https://github.com/user-attachments/assets/e5bc6c51-5f8e-401a-a206-996fa6e62291" />
