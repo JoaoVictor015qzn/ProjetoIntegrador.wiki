@@ -1,4 +1,4 @@
-## O Walk é um sistema web voltado para a moda sustentável, permitindo que usuários anunciem, comprem e gerenciem roupas usadas de forma simples e segura. A plataforma inclui funcionalidades de cadastro, edição de perfil, gerenciamento de anúncios e navegação intuitiva entre produtos. O objetivo é oferecer uma experiência prática que incentive o reuso de peças e reduza o descarte têxtil.
+### O Walk é um sistema web voltado para a moda sustentável, permitindo que usuários anunciem, comprem e gerenciem roupas usadas de forma simples e segura. A plataforma inclui funcionalidades de cadastro, edição de perfil, gerenciamento de anúncios e navegação intuitiva entre produtos. O objetivo é oferecer uma experiência prática que incentive o reuso de peças e reduza o descarte têxtil.
 
 # Tela de Login - A tela de Login permite que o usuário acesse sua conta com segurança. Ela oferece uma interface simples e direta para agilizar o acesso ao sistema.
 
