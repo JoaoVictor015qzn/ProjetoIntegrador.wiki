@@ -2,7 +2,7 @@
 
 # Tela de Login - A tela de Login permite que o usuário acesse sua conta com segurança. Ela oferece uma interface simples e direta para agilizar o acesso ao sistema.
 
-### :heavy_check_mark: Funcionalidades
+### 📌 Elementos da Tela
 
 * Seleção do tipo de login: Pessoa Física (PF) ou Pessoa Jurídica (PJ – CNPJ).
 * Campo para inserir e-mail.
@@ -15,7 +15,7 @@
 
 # Tela de senha - A tela de Esqueceu a Senha permite que o usuário recupere o acesso à sua conta de forma rápida e segura. Nela, o usuário informa seu e-mail cadastrado para receber instruções de redefinição de senha.
 
-### :heavy_check_mark: Funcionalidades
+### 📌 Elementos da Tela
 
 * Campo para inserir o e-mail cadastrado.
 * Botão Enviar para solicitar a recuperação.
@@ -26,7 +26,7 @@
 
 # Tela de Cadastro - A tela de Cadastro permite que novos usuários criem uma conta na plataforma Walk, seja como pessoa física (usuário comum) ou como pessoa jurídica (loja ou vendedor profissional). O objetivo é facilitar o acesso ao sistema, garantindo que cada tipo de usuário forneça apenas as informações necessárias para seu perfil.
 
-### :heavy_check_mark: Funcionalidades
+### 📌 Elementos da Tela
 
 * Seleção do tipo de cadastro: Pessoa Física (PF) ou Pessoa Jurídica (PJ – CNPJ).
 * Campos para dados pessoais (nome, e-mail, senha).
@@ -272,3 +272,50 @@ A parte superior exibe o banner da loja e a foto de perfil, ambos editáveis. Lo
 
 <img width="1258" height="605" alt="image" src="https://github.com/user-attachments/assets/ca9c392b-12ae-40f0-b2d8-eb5e5585c063" />
 
+# Tela de Anunciar - A tela Anunciar Produto permite que o vendedor cadastre um novo item na loja de forma organizada e intuitiva. Nessa interface, o usuário pode enviar até várias imagens do produto, visualizar a prévia e removê-las antes de publicar.
+
+### 📌 Elementos da Tela
+
+* Adicionar fotos do produto (até 5 imagens)
+O usuário pode selecionar e visualizar uma prévia das fotos, além de remover e substituir antes do envio.
+
+* Título do produto
+Nome que será exibido para os compradores. Deve ser claro e descritivo.
+
+* Descrição detalhada
+Campo para explicar as características do produto, estado de conservação, materiais, medidas, etc.
+
+* Tamanho
+* Cor
+
+* Marca
+O vendedor informa se o item possui marca ou se é sem marca.
+
+* Categoria do produto
+O usuário seleciona a categoria correspondente (ex.: roupas, acessórios, calçados, tecidos, etc.), facilitando a organização dentro da loja.
+
+**Estado do produto**
+
+* Novo
+* Usado
+O vendedor escolhe qual descreve a condição real do item.
+
+**Preço do produto**
+**Inclui também a explicação das taxas e comissões aplicadas pela plataforma:**
+
+* * A plataforma retém uma porcentagem sobre a venda.
+* * O valor final recebido pelo vendedor é exibido após os cálculos da comissão.
+* * O sistema mostra o preço total que aparecerá para o comprador.
+
+* Peso do produto
+Campo utilizado para cálculo das opções de entrega.
+
+* Tipo de entrega disponível
+O vendedor escolhe como o produto será enviado (ex.: Correios, entrega própria, retirada, transportadora).
+
+**Ação principal**
+
+* Botão "Anunciar"
+Após preencher todos os dados obrigatórios, o vendedor pode confirmar a publicação do item. O sistema valida todas as informações antes de concluir o envio.
+
+<img width="1300" height="604" alt="image" src="https://github.com/user-attachments/assets/dca848b4-487f-4e6c-b2d5-caaee86a4b9c" />
