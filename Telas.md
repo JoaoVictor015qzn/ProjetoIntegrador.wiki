@@ -225,3 +225,50 @@ A exibição é limitada a informações não sensíveis para proteger o usuári
 
 <img width="1304" height="615" alt="image" src="https://github.com/user-attachments/assets/23ae74dd-fd45-4a16-a169-efff276005ac" />
 
+# Tela de Entrega - A tela Entregas reúne todos os pedidos feitos pelo usuário na plataforma Walk e organiza cada um em abas que representam o status atual da compra. Essa página permite acompanhar o progresso da entrega, visualizar detalhes e acessar informações do produto comprado.
+
+### 📌 Elementos da Tela
+
+**A tela é dividida em abas, cada uma representando um estado do pedido. Isso facilita a navegação e deixa o processo mais claro e organizado.**
+**As abas são:**
+
+**Tudo**
+A aba Tudo reúne todos os pedidos do usuário, independentemente do status em que se encontram. É uma visão geral completa e funciona como um histórico filtrado.
+
+**A Pagar**
+Exibe pedidos que foram iniciados, mas ainda não tiveram o pagamento concluído.
+
+**Preparando**
+Mostra pedidos já pagos e que estão sendo separados ou embalados pelo vendedor.
+
+**A Caminho**
+Exibe pedidos que já foram despachados e estão a caminho do endereço de entrega.
+
+**Finalizado**
+Lista pedidos que já foram entregues com sucesso.
+
+**Cancelado**
+Reúne pedidos cancelados pelo usuário ou pela loja.
+
+<img width="1304" height="608" alt="image" src="https://github.com/user-attachments/assets/b8dfec0d-0747-45df-bb28-3c0bd18c99a5" />
+
+
+# Tela Minha Loja - A tela Minha Loja permite que o usuário gerencie totalmente o seu perfil de vendedor dentro da plataforma. Nela, é possível personalizar a identidade visual da loja, acompanhar métricas e controlar os produtos anunciados.
+
+### 📌 Elementos da Tela
+
+A parte superior exibe o banner da loja e a foto de perfil, ambos editáveis. Logo abaixo, o vendedor pode alterar informações como nome da loja, cidade e estado, além de salvar essas modificações rapidamente.
+
+**A interface contém abas organizadas para facilitar a navegação:**
+
+* À venda – Lista de todos os produtos atualmente disponíveis na loja.
+* Vendidos – Histórico de itens já comercializados.
+* Favoritados – Produtos da loja que receberam favoritos dos usuários.
+* Seguidores – Pessoas que acompanham a loja.
+* Seguindo – Outras lojas que este vendedor acompanha.
+* Também há um botão “Solicitar relatório”, permitindo ao vendedor gerar relatórios sobre vendas, engajamento e desempenho da loja.
+
+**Ao final da página, caso não haja produtos anunciados, a loja apresenta uma área destacada com o botão “Anunciar”, incentivando o vendedor a cadastrar novos itens em sua vitrine.**
+
+<img width="1258" height="605" alt="image" src="https://github.com/user-attachments/assets/ca9c392b-12ae-40f0-b2d8-eb5e5585c063" />
+
