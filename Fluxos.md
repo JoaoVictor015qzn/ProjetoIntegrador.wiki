@@ -1,6 +1,6 @@
 ### Esta página mostra, de forma organizada, os principais caminhos que o usuário segue dentro do sistema desde o login até as ações mais importantes como comprar, anunciar e gerenciar o perfil.
 
-## **:white_check_mark: Fluxo de Acesso (Login / Cadastro)**
+## **✅ Fluxo de Acesso (Login / Cadastro)**
 **Passo a passo**
 
 **Usuário abre o sistema e vê a Tela de Login.**
