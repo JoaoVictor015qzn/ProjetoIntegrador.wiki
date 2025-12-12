@@ -9,6 +9,34 @@ Esta página explica como qualquer membro da equipe pode contribuir para o proje
 * Uma branch própria para trabalhar
 * Ambiente de desenvolvimento configurado (React, Node, etc. conforme o projeto)
 
+## 🚀 Como Clonar o Repositório
+
+Abra o terminal e execute:
+
+`git clone https://github.com/JoaoVictor015qzn/ProjetoIntegrador.git`
+
+Depois entre na pasta do projeto:
+
+`cd ProjetoIntegrador/frontend/walk-app/`
+
+### **Instalando Dependências**
+
+Se o projeto usa Node.js (React, Vite, etc):
+
+`npm install`
+
+### **Rodando o Projeto**
+
+Execute:
+
+`npm run dev`
+
+O sistema ficará disponível no navegador, geralmente em:
+
+`http://localhost:5173/`
+ou
+`http://localhost:3000/`
+
 ## Criação de Branch
 
 Sempre crie uma branch nova para cada tarefa.
