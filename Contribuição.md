@@ -5,6 +5,8 @@ Esta página explica como qualquer membro da equipe pode contribuir para o proje
 **Antes de contribuir, certifique-se de ter:**
 
 * Git instalado
+* Docker instalado
+* Asp.net instalado
 * Acesso ao repositório
 * Uma branch própria para trabalhar
 * Ambiente de desenvolvimento configurado (React, Node, etc. conforme o projeto)
