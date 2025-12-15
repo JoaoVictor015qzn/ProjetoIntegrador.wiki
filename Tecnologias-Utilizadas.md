@@ -48,3 +48,6 @@
 ### **🐳 Infraestrutura / DevOps**
 
 * Docker – Usado para contêinerizar o backend e o banco de dados, facilitando deploy, escalabilidade e reprodução do ambiente.
+
+DER
+<img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/11e8595a-0575-4d77-843f-eeb92c2ade90" />
