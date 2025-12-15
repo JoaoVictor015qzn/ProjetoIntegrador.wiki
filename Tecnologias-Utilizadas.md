@@ -50,4 +50,4 @@
 * Docker – Usado para contêinerizar o backend e o banco de dados, facilitando deploy, escalabilidade e reprodução do ambiente.
 
 DER
-<img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/11e8595a-0575-4d77-843f-eeb92c2ade90" />
+<img width="1467" height="727" alt="Tabela-final" src="https://github.com/user-attachments/assets/7f87ca87-5f5c-4d17-aac0-30d5ae29b60b" />
