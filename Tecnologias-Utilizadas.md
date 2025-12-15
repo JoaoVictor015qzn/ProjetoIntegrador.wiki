@@ -1,4 +1,4 @@
-## **🖥️ Frontend**
+![alt](url)## **🖥️ Frontend**
 
 * React 19.x – Biblioteca principal usada na construção da interface.
 * React DOM – Renderização da aplicação no navegador.
@@ -50,4 +50,5 @@
 * Docker – Usado para contêinerizar o backend e o banco de dados, facilitando deploy, escalabilidade e reprodução do ambiente.
 
 DER
-<img width="1467" height="727" alt="Tabela-final" src="https://github.com/user-attachments/assets/7f87ca87-5f5c-4d17-aac0-30d5ae29b60b" />
+<img width="1467" height="727" alt="Tabela-final" src="https://github.com/user-attachments/assets/2561f21c-dcb2-4d90-b8c1-02819ca511f4" />
+
