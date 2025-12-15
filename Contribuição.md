@@ -26,12 +26,16 @@ Depois entre na pasta do projeto:
 Se o projeto usa Node.js (React, Vite, etc):
 
 `npm install`
+` docker-compose up`
+`dotnet run`
 
 ### **Rodando o Projeto**
 
 Execute:
 
 `npm run dev`
+
+
 
 O sistema ficará disponível no navegador, geralmente em:
 
